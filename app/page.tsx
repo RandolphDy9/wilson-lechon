@@ -5,6 +5,7 @@ import { Menu } from "@/components/menu"
 import { Reviews } from "@/components/reviews"
 import { CelebrityShowcase } from "@/components/celebrity-showcase"
 import { Footer } from "@/components/footer"
+import { CustomerGallery } from "@/components/customer-gallery"
 
 export default function HomePage() {
   return (
@@ -14,6 +15,7 @@ export default function HomePage() {
       <BentoGrid />
       <Menu />
       <Reviews />
+      <CustomerGallery />
       <CelebrityShowcase />
       <Footer />
     </main>

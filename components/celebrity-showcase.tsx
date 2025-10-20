@@ -6,24 +6,24 @@ import { Star, Calendar } from "lucide-react"
 export function CelebrityShowcase() {
   const celebrities = [
     {
-      name: "Chef Gordon Ramsay",
+      name: "Chef Joey",
       type: "Celebrity Chef",
       event: "Food Network Special",
       description: "Praised our lechon as 'absolutely brilliant' during his Toronto food tour! 👨‍🍳",
       image: "/celebrity-chef-dining-filipino-food.png",
     },
     {
-      name: "Drake",
+      name: "Donny",
       type: "Music Artist",
       event: "Private Dinner",
-      description: "The 6ix God himself enjoyed our authentic Cebuano feast with his crew! 🎤",
+      description: "The Tiktok influencer himself enjoyed our authentic Cebuano feast with his crew! 🎤",
       image: "/music-artist-enjoying-filipino-meal.png",
     },
     {
-      name: "Simu Liu",
+      name: "Sam Vouche",
       type: "Actor",
       event: "Birthday Celebration",
-      description: "Marvel's Shang-Chi celebrated his birthday with our famous lechon spread! 🎬",
+      description: "Celebrity Sam Vouche celebrated his birthday with our famous lechon spread! 🎬",
       image: "/actor-birthday-party-filipino-restaurant.png",
     },
   ]
@@ -57,7 +57,7 @@ export function CelebrityShowcase() {
 
   return (
     <section id="celebrities" className="py-16 bg-background">
-      <div className="container mx-auto px-4">
+      <div className="container mx-auto px-4 max-w-7xl">
         {/* Celebrity Guests Section */}
         <div className="text-center mb-12">
           <h2 className="text-4xl font-bold text-foreground mb-4">Celebrity Guests & VIP Diners ⭐</h2>
@@ -101,8 +101,8 @@ export function CelebrityShowcase() {
         </div>
 
         {/* Events & Celebrations Section */}
-        <div className="bg-muted/30 rounded-2xl p-8">
-          <div className="text-center mb-12">
+        <div className="bg-muted/30 rounded-2xl">
+          <div className="text-center mb-12 max-w-7xl">
             <h3 className="text-3xl font-bold text-foreground mb-4">Events & Celebrations 🎊</h3>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
               From intimate gatherings to grand celebrations, we've hosted hundreds of memorable events

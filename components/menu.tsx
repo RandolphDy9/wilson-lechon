@@ -147,7 +147,7 @@ export function Menu() {
           <Button
             size="lg"
             variant="outline"
-            className="border-primary text-primary hover:bg-primary hover:text-primary-foreground bg-transparent"
+            className="bg-white text-primary"
           >
             <Crown className="w-5 h-5 mr-2" />
             View Full Menu
